@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+langchain>=0.1.0
+langchain-community>=0.1.0
+langchain-huggingface
+langchain-groq
+langgraph>=0.1.0
+groq
+faiss-cpu
+tiktoken
+PyPDF2
+pydantic
+python-dotenv
+python-multipart
+langchain_text_splitters>=0.1.0
+sentence-transformers
